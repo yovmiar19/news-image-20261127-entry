@@ -1,0 +1,221 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Friday 27 November 2026 — World News in One Image</title>
+<style>
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  html, body { width: 1024px; height: 1024px; overflow: hidden; }
+  body {
+    font-family: 'DejaVu Sans', sans-serif;
+    background: #ffffff; color: #111111;
+    display: flex; flex-direction: column;
+  }
+  /* ---------- header band ---------- */
+  .header {
+    height: 142px; background: #0d1b2e; color: #ffffff;
+    padding: 14px 22px 10px 22px; flex: none;
+  }
+  .dateline {
+    font-size: 42px; font-weight: bold; letter-spacing: 1px;
+    line-height: 1.05; color: #ffffff;
+  }
+  .dateline .gold { color: #e8b93c; }
+  .headline {
+    font-size: 21px; font-weight: bold; color: #e8b93c;
+    margin-top: 6px; line-height: 1.15;
+  }
+  .strapline {
+    font-size: 13.5px; color: #c9d4e0; margin-top: 5px; line-height: 1.2;
+  }
+  /* ---------- Friday strip ---------- */
+  .today {
+    height: 98px; flex: none; background: #fdf3d0;
+    border-bottom: 3px solid #e8b93c;
+    padding: 9px 22px 8px 22px;
+  }
+  .today-label {
+    font-size: 12px; font-weight: bold; letter-spacing: 2px; color: #a3271f;
+  }
+  .today-items { display: flex; gap: 18px; margin-top: 6px; }
+  .today-item { flex: 1; font-size: 13.5px; line-height: 1.3; color: #222222; }
+  .today-item b { color: #0d1b2e; }
+  .today-item .tag {
+    display: inline-block; background: #a3271f; color: #fff;
+    font-size: 10px; font-weight: bold; padding: 1px 5px; border-radius: 3px;
+    vertical-align: 1px; margin-right: 4px;
+  }
+  /* ---------- lead grid ---------- */
+  .leads {
+    height: 398px; flex: none; padding: 10px 16px 8px 16px;
+    display: grid; grid-template-columns: 1fr 1fr 1fr 1fr; grid-template-rows: 1fr 1fr;
+    gap: 8px;
+  }
+  .tile {
+    border: 1px solid #c8c8c8; border-top: 5px solid #0d1b2e;
+    padding: 8px 9px 6px 9px; position: relative; background: #ffffff;
+  }
+  .tile.hot { border-top-color: #a3271f; }
+  .tile .date-tag {
+    position: absolute; top: 7px; right: 8px;
+    font-size: 10px; font-weight: bold; color: #ffffff; background: #0d1b2e;
+    padding: 2px 6px; border-radius: 3px;
+  }
+  .tile.hot .date-tag { background: #a3271f; }
+  .tile .icon { width: 42px; height: 42px; margin-bottom: 6px; }
+  .tile h2 { font-size: 15.5px; line-height: 1.18; font-weight: bold; color: #0d1b2e; }
+  .tile p { font-size: 12.5px; line-height: 1.3; color: #333333; margin-top: 5px; }
+  /* CSS-drawn icons (simple shapes, no emoji) */
+  .ic-flame { width: 42px; height: 42px; background: #a3271f;
+    clip-path: polygon(50% 0%, 61% 22%, 82% 18%, 74% 38%, 96% 50%, 74% 62%, 82% 82%, 61% 78%, 50% 100%, 39% 78%, 18% 82%, 26% 62%, 4% 50%, 26% 38%, 18% 18%, 39% 22%); }
+  .ic-drone { width: 42px; height: 42px; background: #0d1b2e;
+    clip-path: polygon(50% 8%, 58% 38%, 92% 38%, 92% 46%, 60% 46%, 60% 54%, 92% 54%, 92% 62%, 58% 62%, 50% 92%, 42% 62%, 8% 62%, 8% 54%, 40% 54%, 40% 46%, 8% 46%, 8% 38%, 42% 38%); }
+  .ic-bolt { width: 42px; height: 42px; background: #e8b93c;
+    clip-path: polygon(58% 0%, 22% 56%, 44% 56%, 36% 100%, 78% 42%, 54% 42%); }
+  .ic-virus { width: 42px; height: 42px; background: #a3271f; border-radius: 50%;
+    position: relative; }
+  .ic-virus::after { content: ""; position: absolute; left: 13px; top: 13px;
+    width: 16px; height: 16px; background: #ffffff; border-radius: 50%; }
+  .ic-euro { width: 42px; height: 42px; background: #0d1b2e; color: #e8b93c;
+    font-size: 30px; font-weight: bold; line-height: 42px; text-align: center; }
+  .ic-shield { width: 42px; height: 42px; background: #0d1b2e;
+    clip-path: polygon(50% 0%, 100% 18%, 100% 58%, 50% 100%, 0% 58%, 0% 18%); }
+  .ic-mountain { width: 42px; height: 42px; background: #a3271f;
+    clip-path: polygon(0% 100%, 32% 28%, 50% 62%, 66% 18%, 100% 100%); }
+  .ic-nobudget { width: 42px; height: 42px; background: #0d1b2e; border-radius: 50%;
+    position: relative; }
+  .ic-nobudget::after { content: ""; position: absolute; left: -2px; top: 19px;
+    width: 46px; height: 5px; background: #a3271f; transform: rotate(-38deg); }
+  /* ---------- regional columns ---------- */
+  .regions {
+    height: 272px; flex: none; padding: 4px 16px 6px 16px;
+    display: flex; gap: 14px;
+  }
+  .col { flex: 1; }
+  .col h3 {
+    font-size: 12.5px; font-weight: bold; letter-spacing: 1.5px; color: #0d1b2e;
+    border-bottom: 3px solid #e8b93c; padding-bottom: 4px; margin-bottom: 6px;
+  }
+  .col h3 .dot { color: #a3271f; }
+  .col .item { font-size: 12.5px; line-height: 1.32; color: #333333;
+    padding: 5px 0 5px 0; border-bottom: 1px solid #e2e2e2; }
+  .col .item:last-child { border-bottom: none; }
+  .col .item b { color: #0d1b2e; }
+  /* ---------- bottom ticker ---------- */
+  .ticker {
+    height: 114px; flex: none; background: #0d1b2e; color: #ffffff;
+    padding: 10px 22px 8px 22px;
+  }
+  .ticker .tick-label {
+    font-size: 11.5px; font-weight: bold; letter-spacing: 2px; color: #e8b93c;
+  }
+  .ticker p { font-size: 13px; line-height: 1.45; color: #e8eef4; margin-top: 5px; }
+  .ticker p b { color: #ffffff; }
+  .ticker .src { font-size: 10.5px; color: #8fa3b5; margin-top: 4px; }
+</style>
+</head>
+<body>
+
+<div class="header">
+  <div class="dateline">FRIDAY <span class="gold">27 NOVEMBER 2026</span></div>
+  <div class="headline">Gulf under fire, Europe deadlocked, America snowed in</div>
+  <div class="strapline">What the world woke up to &mdash; and what&rsquo;s happening today, Fri 27 Nov</div>
+</div>
+
+<div class="today">
+  <div class="today-label">HAPPENING TODAY &middot; FRIDAY 27 NOV</div>
+  <div class="today-items">
+    <div class="today-item"><span class="tag">27 NOV</span><b>Black Friday</b> &mdash; sales begin across the US as shoppers hit stores after Thanksgiving.</div>
+    <div class="today-item"><span class="tag">27 NOV</span><b>F1 Qatar GP</b> &mdash; Friday practice at Lusail: FP1 16:30, FP2 20:00 Doha time.</div>
+    <div class="today-item"><span class="tag">27 NOV</span><b>Tokyo CPI</b> &mdash; +2.8% headline, core +2.9%; a December BOJ rate hike is in play.</div>
+  </div>
+</div>
+
+<div class="leads">
+  <div class="tile hot">
+    <span class="date-tag">26 NOV</span>
+    <div class="icon ic-flame"></div>
+    <h2>Gulf under fire: Kuwait hit, refinery struck</h2>
+    <p>Iran drones kill 2 Italians in Kuwait; Houthis hit Aramco Jazan, 1 Nepali worker dead.</p>
+  </div>
+  <div class="tile hot">
+    <span class="date-tag">27 NOV</span>
+    <div class="icon ic-drone"></div>
+    <h2>Russia fires 155 drones; NATO jets scrambled</h2>
+    <p>110 downed, 27 sites hit, 1 dead, 16 hurt; power out in 6 regions; Estonia on alert.</p>
+  </div>
+  <div class="tile">
+    <span class="date-tag">26 NOV</span>
+    <div class="icon ic-nobudget"></div>
+    <h2>EU budget summit collapses in Brussels</h2>
+    <p>No deal on &euro;1.582tn budget or &euro;45bn Ukraine loan; 24 of 27 backed the loan.</p>
+  </div>
+  <div class="tile">
+    <span class="date-tag">26 NOV</span>
+    <div class="icon ic-bolt"></div>
+    <h2>Thanksgiving nor&rsquo;easter batters US East Coast</h2>
+    <p>925,000+ without power, 2,500+ flights delayed; Macy&rsquo;s parade postponed, a first for weather.</p>
+  </div>
+  <div class="tile">
+    <span class="date-tag">26 NOV</span>
+    <div class="icon ic-virus"></div>
+    <h2>Congo Ebola passes 12,000 cases</h2>
+    <p>12,021 cases, 5,904 deaths; responders pull out amid rebel fighting.</p>
+  </div>
+  <div class="tile">
+    <span class="date-tag">26 NOV</span>
+    <div class="icon ic-euro">&euro;</div>
+    <h2>EU picks Hernandez de Cos for ECB</h2>
+    <p>First Spaniard to lead the central bank; succeeds Lagarde in February.</p>
+  </div>
+  <div class="tile">
+    <span class="date-tag">26 NOV</span>
+    <div class="icon ic-shield"></div>
+    <h2>Gaza: 8&ndash;10 killed despite ceasefire</h2>
+    <p>War toll reaches 74,772; 1,705 killed since the October ceasefire.</p>
+  </div>
+  <div class="tile">
+    <span class="date-tag">26 NOV</span>
+    <div class="icon ic-mountain"></div>
+    <h2>Bogor gold-mine flood: 13 dead</h2>
+    <p>13 miners still trapped in the flooded 100m shaft; search resumes.</p>
+  </div>
+</div>
+
+<div class="regions">
+  <div class="col">
+    <h3><span class="dot">&#9632;</span> MIDDLE EAST &amp; AFRICA</h3>
+    <div class="item"><b>Guinea-Bissau</b> &mdash; military rulers delay elections by about two years.</div>
+    <div class="item"><b>Erbil protests</b> &mdash; thousands march as Baghdad takes Kurdish oil exports.</div>
+    <div class="item"><b>Slavyansk refinery</b> &mdash; Ukraine strikes Russian refinery; 4 injured.</div>
+  </div>
+  <div class="col">
+    <h3><span class="dot">&#9632;</span> EUROPE</h3>
+    <div class="item"><b>Grain ships hit</b> &mdash; Russia strikes two vessels near Odesa ports.</div>
+    <div class="item"><b>UK migration</b> &mdash; net migration falls to 77,000, lowest since 1997.</div>
+    <div class="item"><b>France polls</b> &mdash; Le Pen leads at ~33%; centre has no candidate.</div>
+    <div class="item"><b>Spain votes Sunday</b> &mdash; campaigning ends ahead of snap election.</div>
+  </div>
+  <div class="col">
+    <h3><span class="dot">&#9632;</span> ASIA-PACIFIC</h3>
+    <div class="item"><b>NZ deadlock</b> &mdash; Luxon coalition wins 65 of 130 seats, one short.</div>
+    <div class="item"><b>Duterte trial</b> &mdash; ICC trial of ex-president starts Monday.</div>
+    <div class="item"><b>Bangchak blast</b> &mdash; Bangkok refinery explosion injures 9, all units shut.</div>
+    <div class="item"><b>Nvidia curb</b> &mdash; server shipments halted to Malaysia, Singapore, Thailand, Indonesia.</div>
+  </div>
+  <div class="col">
+    <h3><span class="dot">&#9632;</span> AMERICAS</h3>
+    <div class="item"><b>Trump probe</b> &mdash; demands inquiry into GDP revision, 3.4% to 4.3%.</div>
+    <div class="item"><b>Norse Atlantic</b> &mdash; airline grounds all flights amid cash crisis.</div>
+    <div class="item"><b>Brazil prices</b> &mdash; mid-November inflation eases to 4.64%.</div>
+  </div>
+</div>
+
+<div class="ticker">
+  <div class="tick-label">MARKETS &middot; TECH &middot; SPORT</div>
+  <p><b>Brent near $97</b>, ending a 3-week losing streak &nbsp;&middot;&nbsp; <b>Chinese stocks</b> post biggest daily rise in ~2 years &nbsp;&middot;&nbsp; <b>China industrial profits +20.1%</b> in October &nbsp;&middot;&nbsp; <b>S&amp;P puts Nvidia AA on CreditWatch Negative</b> &nbsp;&middot;&nbsp; <b>Europa League:</b> Bournemouth win 5th straight &nbsp;&middot;&nbsp; <b>Chess:</b> Gukesh&ndash;Sindarov Game 3 drawn, 1.5&ndash;1.5 &nbsp;&middot;&nbsp; <b>OpenAI</b> admits GPT-6.2 metering bug</p>
+  <div class="src">Sources: Reuters &middot; AP &middot; BBC &middot; Kyiv Post &middot; NBS &middot; 27 Nov 2026</div>
+</div>
+
+</body>
+</html>
