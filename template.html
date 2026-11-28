@@ -45,6 +45,11 @@
     font-size: 10px; font-weight: bold; padding: 1px 5px; border-radius: 3px;
     vertical-align: 1px; margin-right: 4px;
   }
+  .ticker .tag {
+    display: inline-block; background: #a3271f; color: #fff;
+    font-size: 10px; font-weight: bold; padding: 1px 5px; border-radius: 3px;
+    vertical-align: 1px; margin-right: 3px;
+  }
   /* ---------- lead grid ---------- */
   .leads {
     height: 398px; flex: none; padding: 10px 16px 8px 16px;
@@ -125,8 +130,8 @@
 <div class="today">
   <div class="today-label">HAPPENING TODAY &middot; FRIDAY 27 NOV</div>
   <div class="today-items">
-    <div class="today-item"><span class="tag">27 NOV</span><b>Black Friday</b> &mdash; sales begin across the US as shoppers hit stores after Thanksgiving.</div>
-    <div class="today-item"><span class="tag">27 NOV</span><b>F1 Qatar GP</b> &mdash; Friday practice at Lusail: FP1 16:30, FP2 20:00 Doha time.</div>
+    <div class="today-item"><span class="tag">27 NOV</span><b>Black Friday</b> &mdash; US online spend $9.7bn by 6:30pm ET, +12.8%, heading for $13bn+ (Adobe).</div>
+    <div class="today-item"><span class="tag">27 NOV</span><b>F1 Qatar GP</b> &mdash; Antonelli tops both Friday practices, Mercedes 1-2.</div>
     <div class="today-item"><span class="tag">27 NOV</span><b>Tokyo CPI</b> &mdash; +2.8% headline, core +2.9%; a December BOJ rate hike is in play.</div>
   </div>
 </div>
@@ -136,25 +141,31 @@
     <span class="date-tag">26 NOV</span>
     <div class="icon ic-flame"></div>
     <h2>Gulf under fire: Kuwait hit, refinery struck</h2>
-    <p>Iran drones kill 2 Italians in Kuwait; Houthis hit Aramco Jazan, 1 Nepali worker dead.</p>
+    <p>Iran drones kill 2 in Kuwait &middot; Houthis hit Aramco Jazan.</p>
   </div>
   <div class="tile hot">
     <span class="date-tag">27 NOV</span>
     <div class="icon ic-drone"></div>
     <h2>Russia fires 155 drones; NATO jets scrambled</h2>
-    <p>110 downed, 27 sites hit, 1 dead, 16 hurt; power out in 6 regions; Estonia on alert.</p>
+    <p>110 of 155 drones downed &middot; 1 dead, 16 hurt &middot; power out in 6 regions.</p>
+  </div>
+  <div class="tile hot">
+    <span class="date-tag">27 NOV</span>
+    <div class="icon ic-nobudget"></div>
+    <h2>NZ final count: hung parliament</h2>
+    <p>Luxon&rsquo;s bloc 65/130 after 10-seat overhang, one short; Opportunity Party holds key.</p>
   </div>
   <div class="tile">
     <span class="date-tag">26 NOV</span>
     <div class="icon ic-nobudget"></div>
     <h2>EU budget summit collapses in Brussels</h2>
-    <p>No deal on &euro;1.582tn budget or &euro;45bn Ukraine loan; 24 of 27 backed the loan.</p>
+    <p>No deal on &euro;1.582tn budget or &euro;45bn Ukraine loan.</p>
   </div>
   <div class="tile">
     <span class="date-tag">26 NOV</span>
     <div class="icon ic-bolt"></div>
     <h2>Thanksgiving nor&rsquo;easter batters US East Coast</h2>
-    <p>925,000+ without power, 2,500+ flights delayed; Macy&rsquo;s parade postponed, a first for weather.</p>
+    <p>925,000+ without power &middot; 2,500+ flights delayed &middot; parade postponed.</p>
   </div>
   <div class="tile">
     <span class="date-tag">26 NOV</span>
@@ -166,13 +177,7 @@
     <span class="date-tag">26 NOV</span>
     <div class="icon ic-euro">&euro;</div>
     <h2>EU picks Hernandez de Cos for ECB</h2>
-    <p>First Spaniard to lead the central bank; succeeds Lagarde in February.</p>
-  </div>
-  <div class="tile">
-    <span class="date-tag">26 NOV</span>
-    <div class="icon ic-shield"></div>
-    <h2>Gaza: 8&ndash;10 killed despite ceasefire</h2>
-    <p>War toll reaches 74,772; 1,705 killed since the October ceasefire.</p>
+    <p>First Spaniard to lead the bank; Lagarde exits early, 7 Feb.</p>
   </div>
   <div class="tile">
     <span class="date-tag">26 NOV</span>
@@ -185,27 +190,27 @@
 <div class="regions">
   <div class="col">
     <h3><span class="dot">&#9632;</span> MIDDLE EAST &amp; AFRICA</h3>
+    <div class="item"><b>Gaza</b> &mdash; 8&ndash;10 killed despite ceasefire; war toll reaches 74,772.</div>
     <div class="item"><b>Guinea-Bissau</b> &mdash; military rulers delay elections by about two years.</div>
     <div class="item"><b>Erbil protests</b> &mdash; thousands march as Baghdad takes Kurdish oil exports.</div>
-    <div class="item"><b>Slavyansk refinery</b> &mdash; Ukraine strikes Russian refinery; 4 injured.</div>
   </div>
   <div class="col">
     <h3><span class="dot">&#9632;</span> EUROPE</h3>
     <div class="item"><b>Grain ships hit</b> &mdash; Russia strikes two vessels near Odesa ports.</div>
+    <div class="item"><b>Slavyansk refinery</b> &mdash; Ukraine strikes Russian refinery; 4 injured.</div>
     <div class="item"><b>UK migration</b> &mdash; net migration falls to 77,000, lowest since 1997.</div>
     <div class="item"><b>France polls</b> &mdash; Le Pen leads at ~33%; centre has no candidate.</div>
     <div class="item"><b>Spain votes Sunday</b> &mdash; campaigning ends ahead of snap election.</div>
   </div>
   <div class="col">
     <h3><span class="dot">&#9632;</span> ASIA-PACIFIC</h3>
-    <div class="item"><b>NZ deadlock</b> &mdash; Luxon coalition wins 65 of 130 seats, one short.</div>
     <div class="item"><b>Duterte trial</b> &mdash; ICC trial of ex-president starts Monday.</div>
     <div class="item"><b>Bangchak blast</b> &mdash; Bangkok refinery explosion injures 9, all units shut.</div>
     <div class="item"><b>Nvidia curb</b> &mdash; server shipments halted to Malaysia, Singapore, Thailand, Indonesia.</div>
   </div>
   <div class="col">
     <h3><span class="dot">&#9632;</span> AMERICAS</h3>
-    <div class="item"><b>Trump probe</b> &mdash; demands inquiry into GDP revision, 3.4% to 4.3%.</div>
+    <div class="item"><b>Trump probe</b> &mdash; orders probe after GDP revised up to 4.3%.</div>
     <div class="item"><b>Norse Atlantic</b> &mdash; airline grounds all flights amid cash crisis.</div>
     <div class="item"><b>Brazil prices</b> &mdash; mid-November inflation eases to 4.64%.</div>
   </div>
@@ -213,7 +218,7 @@
 
 <div class="ticker">
   <div class="tick-label">MARKETS &middot; TECH &middot; SPORT</div>
-  <p><b>Brent near $97</b>, ending a 3-week losing streak &nbsp;&middot;&nbsp; <b>Chinese stocks</b> post biggest daily rise in ~2 years &nbsp;&middot;&nbsp; <b>China industrial profits +20.1%</b> in October &nbsp;&middot;&nbsp; <b>S&amp;P puts Nvidia AA on CreditWatch Negative</b> &nbsp;&middot;&nbsp; <b>Europa League:</b> Bournemouth win 5th straight &nbsp;&middot;&nbsp; <b>Chess:</b> Gukesh&ndash;Sindarov Game 3 drawn, 1.5&ndash;1.5 &nbsp;&middot;&nbsp; <b>OpenAI</b> admits GPT-6.2 metering bug</p>
+  <p><span class="tag">27 NOV</span><b>Brent near $97</b>, ending a 3-week losing streak &nbsp;&middot;&nbsp; <span class="tag">27 NOV</span><b>Chinese stocks</b> post biggest daily rise in ~2 years &nbsp;&middot;&nbsp; <span class="tag">27 NOV</span><b>China industrial profits +20.1%</b> in October &nbsp;&middot;&nbsp; <b>S&amp;P puts Nvidia AA on CreditWatch Negative</b> &nbsp;&middot;&nbsp; <b>Europa League:</b> Bournemouth win 5th straight &nbsp;&middot;&nbsp; <b>Chess:</b> Gukesh&ndash;Sindarov Game 3 drawn, 1.5&ndash;1.5 &nbsp;&middot;&nbsp; <b>OpenAI</b> admits GPT-6.2 metering bug</p>
   <div class="src">Sources: Reuters &middot; AP &middot; BBC &middot; Kyiv Post &middot; NBS &middot; 27 Nov 2026</div>
 </div>
 
